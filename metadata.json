@@ -1,0 +1,6 @@
+{
+  "name": "Mauli Tours & Travels",
+  "description": "Premium travel, cab rental, outstation trips, airport transfers, and tour services based in Pimpri-Chinchwad, Pune, Maharashtra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
